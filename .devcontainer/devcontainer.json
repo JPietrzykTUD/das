@@ -1,0 +1,33 @@
+{
+  "name": "Ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile.ubuntu"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-python.python",
+        "ms-azuretools.vscode-docker",
+        "microsoft.simple-browser",
+        "ms-vscode.cmake-tools",
+        "ms-vscode.cpptools-extension-pack",
+        "ms-kubernetes-tools.vscode-kubernetes-tools",
+        "GitHub.copilot",
+        "MatthewEvers.compiler-explorer",
+        "ykiko.vscode-compiler-explorer",
+        "DBTUD.tslgen-edit",
+        "Aniny.codetohtml",
+        "ms-toolsai.datawrangler",
+        "jonathan-yeung.mark-sharp",
+        "tintinweb.graphviz-interactive-preview",
+        "openai.chatgpt",
+        "mohsen1.prettify-json",
+        "marimo-team.vscode-marimo",
+        "ms-toolsai.jupyter",
+        "ms-toolsai.jupyter-renderers",
+        "IBM.output-colorizer"
+      ]
+    }
+  }
+}

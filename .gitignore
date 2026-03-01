@@ -1,0 +1,39 @@
+*.gz
+**/*.gz
+# ignore all build direcotries
+build/
+build-*
+# ignore build directories in subdirectories
+**/build/
+**/build-*
+.cache
+
+# ignore all csv files in root and in subdirectories
+*.csv
+# ignore all csv files in subdirectories
+**/*.csv
+
+*.bin
+
+**/*.bin
+
+dict.json
+**/dict.json
+*.png
+**/*.png
+**/table.json
+**/*.dot
+experiments/
+# analysis/
+# !analysis/job/*.ipynb
+# !analysis/job/*.py
+# !analysis/job/*.cpp
+# !analysis/job/*.hpp
+# !analysis/job/*.h
+# !analysis/job/CMakeLists.txt
+_old_benchmarks
+
+__marimo__
+visualization/output_pdfs/
+
+das_artifact/
